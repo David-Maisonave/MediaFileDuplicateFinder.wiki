@@ -1,0 +1,27 @@
+# Search Option under Settings->**Misc**
+### Use native Ffmpeg binding
+- When this options is enabled, it will call ffmpeg functions natively instead of spawning a new ffmpeg.exe process. This is MUCH(!!) faster.
+  - WARNING: Must use the latest SHARED and STABLE ffmpeg version. If something goes wrong then whole program will crash.
+- Default value = (Windows=enabled, otherwise=disabled)
+- By default this value is enabled on Windows platform, because the Windows MSI package comes with the correct ffmpeg binaries.
+
+### Max Degree Of Parallelism
+- Limits the quantity of simultaneous tasks. A value of -1 leaves it up to the system to decide.
+- Default value = -1
+- The search generally executes faster with a higher value, but it also consumes more CPU processing.
+- A value of 1 is recommended when troubleshooting or debugging MediaFileDuplicateFinder (**MFDF**).
+
+### Always retry failed sampling
+- When this options is enabled, scan engine will try to generate thumbprints of failed entries each time it is run. Otherwise consecutive attempt will be taken only after cleanup of the database.
+
+
+
+
+
+
+
+
+
+
+
+
