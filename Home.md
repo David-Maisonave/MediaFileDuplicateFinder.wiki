@@ -1,2 +1,3 @@
 Welcome to the MediaFileDuplicateFinder wiki!
 Media-File-Duplicate-Finder finds duplicated video and image files based on similarities. Finds duplicates which have different file types, format, resolution, frame rate, watermark, and file tags.
+Binaries are available for [download](https://github.com/David-Maisonave/MediaFileDuplicateFinder/releases/latest) for three different platforms (Windows, Linux, & MacOS). The Windows binaries are available in an install MSI package and in a portable ZIP file.
