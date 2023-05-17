@@ -1,4 +1,4 @@
-# Search Option under Settings->**Misc**
+# Settings->**Misc**
 ### Use native Ffmpeg binding
 - When this options is enabled, it will call ffmpeg functions natively instead of spawning a new ffmpeg.exe process. This is MUCH(!!) faster.
   - WARNING: Must use the latest SHARED and STABLE ffmpeg version. If something goes wrong then whole program will crash.
