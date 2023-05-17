@@ -23,11 +23,14 @@
 - If checked, scan is also performed against entire database unless database files are excluded otherwise (i.e. exclude list, file path must contain, etc)
 - Default value = disabled (**unchecked**)
 
+### Hardware Acceleration
+- Hardware acceleration mode of ffmpeg
+- Default value = **auto**
 
-
-
-
-
+### Custom FF Arguments
+- FF(mpeg/probe) arguments passed to the end of the internal arguments.
+- Default value = {empty}
+- Most users can leave this empty.
 
 
 
