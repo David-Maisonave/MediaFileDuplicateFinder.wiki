@@ -14,7 +14,13 @@
 ### Always retry failed sampling
 - When this options is enabled, scan engine will try to generate thumbprints of failed entries each time it is run. Otherwise consecutive attempt will be taken only after cleanup of the database.
 
+### Scan against non-existing files
+- If checked non-existing files which have all necessary information are included.
+- Default value = disabled (unchecked)
 
+### Scan against entire database
+- If checked, scan is also performed against entire database unless database files are excluded otherwise (i.e. exclude list, file path must contain, etc)
+- Default value = disabled (unchecked)
 
 
 
