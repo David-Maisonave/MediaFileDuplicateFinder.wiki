@@ -1,2 +1,2 @@
 # [Downloads](https://github.com/David-Maisonave/MediaFileDuplicateFinder/releases/latest)
-- For the latest release, click [here](https://github.com/David-Maisonave/MediaFileDuplicateFinder/releases/latest).
+- Click [here](https://github.com/David-Maisonave/MediaFileDuplicateFinder/releases/latest) to download the latest release.
