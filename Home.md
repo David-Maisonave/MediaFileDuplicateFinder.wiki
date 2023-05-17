@@ -1,0 +1,2 @@
+Welcome to the MediaFileDuplicateFinder wiki!
+Media-File-Duplicate-Finder finds duplicated video and image files based on similarities. Finds duplicates which have different file types, format, resolution, frame rate, watermark, and file tags.
