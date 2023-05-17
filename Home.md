@@ -1,4 +1,6 @@
-Welcome to the MediaFileDuplicateFinder wiki!
+Welcome to the MediaFileDuplicateFinder (MFDF) wiki!
+
+![RepositoryBanner](https://github.com/David-Maisonave/MediaFileDuplicateFinder/blob/main/VDF.GUI/Assets/RepositoryBanner_Small.png)
 
 Media-File-Duplicate-Finder finds duplicated video and image files based on similarities. Finds duplicates which have different file types, format, resolution, frame rate, watermark, and file tags.
 
